@@ -156,11 +156,13 @@ const Payment = () => {
                                 "Payment verified and booking confirmed!",
                                 "success"
                             );
+                            console.log(user);
+                            console.log(user?._id);
 
                             // Navigate only after backend confirmation.
                             // Update this route if your app uses a different
                             // My Bookings route.
-                            navigate(`/MyBookings/${user._id}`, {
+                            navigate(`/MyBookings/${user?._id}`, {
                                 replace: true,
                                 state: {
                                     booking: result.booking,
@@ -172,6 +174,7 @@ const Payment = () => {
                                 "The server has not confirmed the booking. Check payment and booking status before retrying."
                             );
                         }
+
                     } catch (error) {
                         showMessage(
                             error.response?.data?.message ||
