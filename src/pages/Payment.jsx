@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
+import { useSelector } from "react-redux";
 import paymentServices from "../services/paymentServices";
+
 
 const Payment = () => {
     const location = useLocation();
     const navigate = useNavigate();
+    const user = useSelector((state) => state.user);
 
     // Details passed from Room.jsx
     const booking = location.state?.booking;
