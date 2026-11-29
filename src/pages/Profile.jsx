@@ -16,6 +16,8 @@ const Profile = () => {
     const [error, setError] = useState("");
 
     const user = me?.user;
+    console.log(loaderdata);
+    console.log(user);
 
     const handleUpdate = async (e) => {
         e.preventDefault();
