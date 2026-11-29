@@ -153,7 +153,7 @@ const Payment = () => {
                             // Navigate only after backend confirmation.
                             // Update this route if your app uses a different
                             // My Bookings route.
-                            navigate(`/mybookings/${user.user._id}`, {
+                            navigate(`/mybookings/${result.booking._id}`, {
                                 replace: true,
                                 state: {
                                     booking: result.booking,
