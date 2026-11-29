@@ -143,6 +143,10 @@ const Payment = () => {
                         );
 
                         const result = verifyResponse.data;
+                        console.log(result);
+                        console.log(result.booking?.userId);
+                        
+                        
 
                         if (result.success && result.booking) {
                             showMessage(
