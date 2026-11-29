@@ -145,8 +145,8 @@ const Payment = () => {
                         const result = verifyResponse.data;
                         console.log(result);
                         console.log(result.booking?.userId);
-                        
-                        
+
+
 
                         if (result.success && result.booking) {
                             showMessage(
@@ -157,7 +157,7 @@ const Payment = () => {
                             // Navigate only after backend confirmation.
                             // Update this route if your app uses a different
                             // My Bookings route.
-                            navigate("/mybookings/:id", {
+                            navigate(`/MyBookings/${user._id}`, {
                                 replace: true,
                                 state: {
                                     booking: result.booking,
