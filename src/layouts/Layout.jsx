@@ -180,7 +180,7 @@ const Layout = ({ children }) => {
 
                                 <li>
                                     <button
-                                        onClick={() => navigate("/roomlist")}
+                                        onClick={() => navigate("/register")}
                                         className="hover:text-[#D4B77E] transition"
                                     >
                                         Explore Rooms
@@ -189,7 +189,7 @@ const Layout = ({ children }) => {
 
                                 <li>
                                     <button
-                                        onClick={() => navigate("/Profile")}
+                                        onClick={() => navigate("/register")}
                                         className="hover:text-[#D4B77E] transition"
                                     >
                                         My Profile

@@ -281,7 +281,7 @@ const Home = () => {
                 </div>
 
             </section>
-            <div className="buttonhm">
+            <div className="px-4 sm:px-6 py-2.5 rounded-lg bg-[#18352F] text-white font-semibold hover:bg-[#A58B5C] transition duration-300">
                 <button onClick={() => navigate("/register")}>Book Room</button>
             </div>
             {/* Footer */}
