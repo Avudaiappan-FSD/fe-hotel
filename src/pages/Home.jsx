@@ -281,8 +281,10 @@ const Home = () => {
                 </div>
 
             </section>
-            <div className="px-4 sm:px-6 py-2.5 rounded-lg bg-[#18352F] text-white font-semibold hover:bg-[#A58B5C] transition duration-300">
-                <button onClick={() => navigate("/register")}>Book Room</button>
+            <div className="flex justify-center py-8">
+                <button onClick={() => navigate("/register")} className="px-10 py-4 rounded-full bg-[#18352F] text-white font-semibold hover:bg-[#D8B47A] hover: text-[#18352F] hover: shadow-xl transition duration-300 hover:-translate-y-1 active: scale-95 transition-all duration-300 ease-in-out">
+                    Book Room
+                </button>
             </div>
             {/* Footer */}
             <footer className="home-footer">
